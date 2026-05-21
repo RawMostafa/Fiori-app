@@ -1,0 +1,2 @@
+sap.ui.define(["fiorifruitsapp/controller/Fiori-app.controller"],function(o){"use strict";QUnit.module("Fiori-app Controller");QUnit.test("I should test the Fiori-app controller",function(i){var t=new o;t.onInit();i.ok(t)})});
+//# sourceMappingURL=Fiori-app.controller.js.map

@@ -1,0 +1,1 @@
+{"version":3,"file":"Fiori-app.controller.js","names":["sap","ui","define","Controller","QUnit","module","test","assert","oAppController","onInit","ok"],"sources":["Fiori-app-dbg.controller.js"],"mappings":"AAEAA,IAAIC,GAAGC,OAAO,CACb,kDACE,SAAUC,GACZ,aAEAC,MAAMC,OAAO,wBAEbD,MAAME,KAAK,yCAA0C,SAAUC,GAC9D,IAAIC,EAAiB,IAAIL,EACzBK,EAAeC,SACfF,EAAOG,GAAGF,EACX,EAED","ignoreList":[]}
